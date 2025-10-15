@@ -1,5 +1,5 @@
 # Scoreboard Project
-JavaScript scoreboard tracker
+JavaScript scoreboard tracker for learning purposes.
 
 View Live Staging Site
 
